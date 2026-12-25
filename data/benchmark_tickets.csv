@@ -1,0 +1,201 @@
+ticket_id,date,channel,text
+1,2026-10-18,support_ticket,Device SKU-4410 threw critical boot error ERR-502 after firmware update and failed to restart.
+2,2026-10-20,support_ticket,Checkout timed out with ERR-504 and double billed order ORD-9081 twice on my Visa card.
+3,2026-10-22,review,Tracking portal shows ERR-408 for package ORD-9082 and delivery is 11 days late with no update.
+4,2026-10-25,review,"Severe overheating on flagship unit SKU-7721 after 15 minutes of continuous use, smells burnt."
+5,2026-10-26,review,Great support team! They replaced my overheating defective unit SKU-7721 with no hassle in 2 days.
+6,2026-10-27,support_ticket,"Order ORD-9099 shipped the wrong item — received SKU-1002 instead of SKU-4410, not as described."
+7,2026-11-01,support_ticket,Invoice INV-7788 charged an unexpected $45 customs fee that was never disclosed at checkout.
+8,2026-11-03,review,Excellent shipping speed on ORD-9100 — package arrived a day early in perfect condition.
+9,2026-11-04,support_ticket,Courier delivered package ORD-9101 to the wrong building despite clear delivery instructions.
+10,2026-11-05,review,Refund for returned order ORD-9102 still missing after 14 days despite confirmation email.
+11,2026-10-28,review,Really happy with customer support resolving my refund and billing question within an hour.
+12,2026-10-29,support_ticket,Quick question: does SKU-4410 ship with a spare pin connector in the box?
+13,2026-10-26,review,"Unit SKU-3310 overheats after about 12 minutes of continuous use, seems like a defect."
+14,2026-08-28,review,Support agent gave conflicting refund instructions and dropped the chat twice.
+15,2026-10-15,support_ticket,I was charged twice for order ORD-5597 and still have no refund after 16 days. Very frustrating.
+16,2026-08-20,support_ticket,Package for ORD-7216 has been stuck in 'processing' for 16 days with no tracking update.
+17,2026-10-17,support_ticket,Refund for returned item SKU-1002 still has not shown up in my bank account after 6 days.
+18,2026-10-10,review,Package for ORD-6977 has been stuck in 'processing' for 6 days with no tracking update.
+19,2026-09-07,review,Delivery driver left the box in the rain; the carton was soaked and the item may be damaged.
+20,2026-08-21,support_ticket,I would like to update the shipping address on pending order ORD-8098.
+21,2026-10-08,review,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+22,2026-08-08,support_ticket,Customer support closed my ticket for ORD-4786 without resolving the issue or replying.
+23,2026-10-12,review,I was charged twice for order ORD-7594 and still have no refund after 11 days. Very frustrating.
+24,2026-09-03,review,"Excellent value for the price, matches the technical specifications listed for ORD-2741."
+25,2026-08-18,review,Charged a foreign currency conversion fee not shown anywhere during checkout on ORD-7119.
+26,2026-10-27,review,The switch inside SKU-1002 feels loose and stopped working after 7 days of normal use.
+27,2026-10-10,support_ticket,Delivery took over 17 days even though checkout promised 3-5 business days. Really disappointed.
+28,2026-08-15,review,"Great product SKU-8840, works exactly as described and shipping arrived a day early."
+29,2026-10-04,review,"Tracking marks ORD-4716 as delivered, but I never received the package at my address."
+30,2026-08-21,review,"Solid build quality on SKU-8840, no issues at all after two weeks of daily use."
+31,2026-09-09,support_ticket,"Unit SKU-3310 overheats after about 11 minutes of continuous use, seems like a defect."
+32,2026-08-09,support_ticket,Recurring monthly charge of $29 keeps appearing after I cancelled my subscription last month.
+33,2026-09-03,review,Is the warranty period 12 months or 24 months on SKU-2104?
+34,2026-09-21,support_ticket,"Battery drains completely in under 30 minutes on SKU-2104, definitely faulty hardware."
+35,2026-08-09,review,Where can I download the PDF invoice for order ORD-4588?
+36,2026-08-30,review,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+37,2026-08-28,support_ticket,I was charged twice for order ORD-8042 and still have no refund after 10 days. Very frustrating.
+38,2026-10-24,review,"Screen on SKU-5501 flickers constantly when plugged into the adapter, appears defective."
+39,2026-08-08,review,Tracking link for ORD-4367 returned ERR-503 and never updated after leaving the warehouse.
+40,2026-08-18,support_ticket,Delivery driver left the box in the rain; the carton was soaked and the item may be damaged.
+41,2026-08-07,review,Shipment for SKU-2104 is delayed at customs with no clear update on the new arrival date.
+42,2026-10-01,support_ticket,"Unit SKU-1002 overheats after about 21 minutes of continuous use, seems like a defect."
+43,2026-09-03,support_ticket,Invoice INV-8392 includes a mystery handling fee I never authorized.
+44,2026-08-28,review,Support quickly refunded the duplicate charge on ORD-3336. Very smooth experience.
+45,2026-10-14,review,Is the warranty period 12 months or 24 months on SKU-6620?
+46,2026-10-26,review,Connector received for ORD-1465 is missing a pin and does not fit my existing setup.
+47,2026-10-24,review,Fast shipping and careful packaging — even the fragile connector arrived in great shape.
+48,2026-09-20,support_ticket,"Casing on SKU-3310 arrived cracked, looks like poor packaging damaged it during shipping."
+49,2026-08-10,review,Charged a foreign currency conversion fee not shown anywhere during checkout on ORD-4745.
+50,2026-08-21,support_ticket,Product firmware crashed repeatedly with code ERR-400 and failed within a week.
+51,2026-10-24,support_ticket,Shipment for SKU-8840 is delayed at customs with no clear update on the new arrival date.
+52,2026-10-17,support_ticket,Unexpected late fee on invoice INV-3166 even though payment cleared before the due date.
+53,2026-09-02,support_ticket,Refund for returned item SKU-8840 still has not shown up in my bank account after 11 days.
+54,2026-08-17,review,"Great product SKU-8840, works exactly as described and shipping arrived a day early."
+55,2026-08-15,review,Product firmware crashed repeatedly with code ERR-429 and failed within a week.
+56,2026-08-06,review,Unexpected late fee on invoice INV-5469 even though payment cleared before the due date.
+57,2026-09-15,review,Package for ORD-8363 has been stuck in 'processing' for 10 days with no tracking update.
+58,2026-09-22,review,Fast shipping and careful packaging — even the fragile connector arrived in great shape.
+59,2026-10-29,review,Refund for returned item SKU-5501 still has not shown up in my bank account after 10 days.
+60,2026-09-14,support_ticket,I was charged twice for order ORD-8033 and still have no refund after 9 days. Very frustrating.
+61,2026-09-05,support_ticket,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+62,2026-08-04,support_ticket,"Solid build quality on SKU-8840, no issues at all after two weeks of daily use."
+63,2026-09-14,support_ticket,Charged a foreign currency conversion fee not shown anywhere during checkout on ORD-2462.
+64,2026-09-02,review,Waited 6 days for support to answer my inquiry about ERR-500 with no clear update.
+65,2026-08-09,support_ticket,Invoice INV-1013 includes a mystery handling fee I never authorized.
+66,2026-10-04,support_ticket,Where can I download the PDF invoice for order ORD-6104?
+67,2026-08-25,review,Tracking link for ORD-3672 returned ERR-503 and never updated after leaving the warehouse.
+68,2026-09-08,review,Tracking link for ORD-6548 returned ERR-403 and never updated after leaving the warehouse.
+69,2026-09-26,support_ticket,Tracking link for ORD-7436 returned ERR-500 and never updated after leaving the warehouse.
+70,2026-08-12,support_ticket,Wrong product shipped on ORD-7502 — accessory is incompatible and not as described.
+71,2026-09-01,review,Really happy with how quickly the replacement part was shipped after my defective report.
+72,2026-10-31,review,Is the warranty period 12 months or 24 months on SKU-1002?
+73,2026-09-24,review,Wrong product shipped on ORD-4273 — accessory is incompatible and not as described.
+74,2026-09-29,review,Billing portal failed with error ERR-403 while trying to cancel my subscription plan.
+75,2026-08-21,support_ticket,Ordered black version of SKU-5501 but received a completely different model and color.
+76,2026-10-20,support_ticket,Waited 11 days for support to answer my inquiry about ERR-403 with no clear update.
+77,2026-09-10,support_ticket,Billing portal failed with error ERR-404 while trying to cancel my subscription plan.
+78,2026-08-28,review,Customer support was very responsive and resolved my billing question in under an hour.
+79,2026-09-23,review,Invoice INV-3710 includes a mystery handling fee I never authorized.
+80,2026-09-08,support_ticket,Package for ORD-8018 has been stuck in 'processing' for 18 days with no tracking update.
+81,2026-09-04,review,Waited 10 days for support to answer my inquiry about ERR-503 with no clear update.
+82,2026-09-29,review,Package for ORD-4185 has been stuck in 'processing' for 15 days with no tracking update.
+83,2026-08-18,review,"Great product SKU-5501, works exactly as described and shipping arrived a day early."
+84,2026-09-13,review,"Great support team, they replaced my defective unit SKU-3310 with no hassle within 13 days."
+85,2026-11-04,review,Waited 5 days for support to answer my inquiry about ERR-404 with no clear update.
+86,2026-09-01,review,"Casing on SKU-8840 arrived cracked, looks like poor packaging damaged it during shipping."
+87,2026-10-12,review,I was charged twice for order ORD-6089 and still have no refund after 7 days. Very frustrating.
+88,2026-08-21,review,Checking current lead time for restocking model SKU-3310.
+89,2026-08-10,review,Can someone confirm whether SKU-1002 is compatible with the 2026 adapter mount?
+90,2026-09-14,review,Device SKU-8840 arrived defective out of the box and does not power on at all.
+91,2026-10-02,support_ticket,"Casing on SKU-6620 arrived cracked, looks like poor packaging damaged it during shipping."
+92,2026-11-02,review,Refund for returned item SKU-5501 still has not shown up in my bank account after 7 days.
+93,2026-09-11,support_ticket,Product firmware crashed repeatedly with code ERR-429 and failed within a week.
+94,2026-09-18,review,Customer support was very responsive and resolved my billing question in under an hour.
+95,2026-09-03,support_ticket,Item arrived 18 days late with a broken seal and missing packing slip.
+96,2026-11-01,review,Shipment for SKU-1002 is delayed at customs with no clear update on the new arrival date.
+97,2026-08-12,review,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+98,2026-09-24,support_ticket,Tracking link for ORD-6667 returned ERR-404 and never updated after leaving the warehouse.
+99,2026-09-02,support_ticket,Is the warranty period 12 months or 24 months on SKU-3310?
+100,2026-11-03,review,Recurring monthly charge of $29 keeps appearing after I cancelled my subscription last month.
+101,2026-09-08,review,Product firmware crashed repeatedly with code ERR-404 and failed within a week.
+102,2026-10-21,review,Unexpected late fee on invoice INV-3247 even though payment cleared before the due date.
+103,2026-09-13,review,Support quickly refunded the duplicate charge on ORD-1840. Very smooth experience.
+104,2026-08-10,support_ticket,I was charged twice for order ORD-3068 and still have no refund after 5 days. Very frustrating.
+105,2026-08-16,review,"Unit SKU-2104 overheats after about 10 minutes of continuous use, seems like a defect."
+106,2026-09-27,support_ticket,"Battery drains completely in under 32 minutes on SKU-6620, definitely faulty hardware."
+107,2026-10-18,review,"Solid build quality on SKU-6620, no issues at all after two weeks of daily use."
+108,2026-08-21,review,Can someone confirm whether SKU-2104 is compatible with the 2026 adapter mount?
+109,2026-09-07,support_ticket,My card was double billed on invoice INV-2282 for the same subscription renewal.
+110,2026-09-03,review,Charged a foreign currency conversion fee not shown anywhere during checkout on ORD-6791.
+111,2026-09-04,review,Really happy with how quickly the replacement part was shipped after my defective report.
+112,2026-10-28,review,Customer support was very responsive and resolved my billing question in under an hour.
+113,2026-10-16,review,Tracking link for ORD-8722 returned ERR-500 and never updated after leaving the warehouse.
+114,2026-08-30,review,Invoice INV-7017 includes a mystery handling fee I never authorized.
+115,2026-08-23,review,Is the warranty period 12 months or 24 months on SKU-1002?
+116,2026-08-12,support_ticket,"Screen on SKU-3310 flickers constantly when plugged into the adapter, appears defective."
+117,2026-09-12,review,"Battery drains completely in under 35 minutes on SKU-3310, definitely faulty hardware."
+118,2026-09-10,review,Item arrived 4 days late with a broken seal and missing packing slip.
+119,2026-09-22,support_ticket,Delivery took over 3 days even though checkout promised 3-5 business days. Really disappointed.
+120,2026-08-27,review,Refund for returned item SKU-5501 still has not shown up in my bank account after 17 days.
+121,2026-10-20,review,"Tracking marks ORD-8599 as delivered, but I never received the package at my address."
+122,2026-08-12,support_ticket,Device SKU-2104 arrived defective out of the box and does not power on at all.
+123,2026-10-05,support_ticket,My card was double billed on invoice INV-4780 for the same subscription renewal.
+124,2026-09-19,review,Wrong product shipped on ORD-7838 — accessory is incompatible and not as described.
+125,2026-08-01,support_ticket,Unexpected late fee on invoice INV-8078 even though payment cleared before the due date.
+126,2026-09-27,review,Shipment for SKU-6620 is delayed at customs with no clear update on the new arrival date.
+127,2026-08-25,support_ticket,"Casing on SKU-6620 arrived cracked, looks like poor packaging damaged it during shipping."
+128,2026-11-04,support_ticket,I would like to update the shipping address on pending order ORD-5684.
+129,2026-08-17,review,"Battery drains completely in under 23 minutes on SKU-8840, definitely faulty hardware."
+130,2026-08-02,support_ticket,"Casing on SKU-1002 arrived cracked, looks like poor packaging damaged it during shipping."
+131,2026-09-13,support_ticket,Waited 5 days for support to answer my inquiry about ERR-403 with no clear update.
+132,2026-10-09,support_ticket,"Battery drains completely in under 18 minutes on SKU-1002, definitely faulty hardware."
+133,2026-09-25,review,My card was double billed on invoice INV-2923 for the same subscription renewal.
+134,2026-09-11,review,Can someone confirm whether SKU-2104 is compatible with the 2026 adapter mount?
+135,2026-10-12,review,"Solid build quality on SKU-3310, no issues at all after two weeks of daily use."
+136,2026-10-03,review,SKU-2104 does not match the description on the product page at all. Requesting a refund.
+137,2026-08-02,review,"Great support team, they replaced my defective unit SKU-5501 with no hassle within 11 days."
+138,2026-09-14,review,Support quickly refunded the duplicate charge on ORD-8382. Very smooth experience.
+139,2026-08-26,support_ticket,Where can I download the PDF invoice for order ORD-6234?
+140,2026-10-29,support_ticket,Checking current lead time for restocking model SKU-2104.
+141,2026-09-06,support_ticket,Tracking link for ORD-3248 returned ERR-500 and never updated after leaving the warehouse.
+142,2026-11-01,review,Really happy with how quickly the replacement part was shipped after my defective report.
+143,2026-09-09,review,Support agent gave conflicting refund instructions and dropped the chat twice.
+144,2026-11-04,support_ticket,"Great product SKU-3310, works exactly as described and shipping arrived a day early."
+145,2026-09-02,review,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+146,2026-08-10,review,Support quickly refunded the duplicate charge on ORD-8924. Very smooth experience.
+147,2026-08-12,support_ticket,Recurring monthly charge of $29 keeps appearing after I cancelled my subscription last month.
+148,2026-10-26,review,"Great product SKU-6620, works exactly as described and shipping arrived a day early."
+149,2026-09-30,review,Tracking link for ORD-7737 returned ERR-404 and never updated after leaving the warehouse.
+150,2026-10-29,support_ticket,Refund for returned item SKU-6620 still has not shown up in my bank account after 5 days.
+151,2026-08-15,support_ticket,Tracking link for ORD-1955 returned ERR-400 and never updated after leaving the warehouse.
+152,2026-09-23,review,Unexpected late fee on invoice INV-4183 even though payment cleared before the due date.
+153,2026-08-28,support_ticket,"Screen on SKU-5501 flickers constantly when plugged into the adapter, appears defective."
+154,2026-08-08,support_ticket,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+155,2026-10-22,review,Courier dropped my parcel at the wrong building entirely despite the correct delivery address.
+156,2026-08-09,review,"Unit SKU-3310 overheats after about 33 minutes of continuous use, seems like a defect."
+157,2026-10-16,review,Really happy with how quickly the replacement part was shipped after my defective report.
+158,2026-08-17,review,Unexpected late fee on invoice INV-2064 even though payment cleared before the due date.
+159,2026-08-17,review,Recurring monthly charge of $29 keeps appearing after I cancelled my subscription last month.
+160,2026-10-05,support_ticket,Support agent gave conflicting refund instructions and dropped the chat twice.
+161,2026-09-28,support_ticket,"Screen on SKU-2104 flickers constantly when plugged into the adapter, appears defective."
+162,2026-10-02,review,"Unit SKU-5501 overheats after about 29 minutes of continuous use, seems like a defect."
+163,2026-09-05,review,Wrong product shipped on ORD-1602 — accessory is incompatible and not as described.
+164,2026-08-13,support_ticket,"Casing on SKU-6620 arrived cracked, looks like poor packaging damaged it during shipping."
+165,2026-08-30,review,Customer support was very responsive and resolved my billing question in under an hour.
+166,2026-09-10,support_ticket,Item arrived 6 days late with a broken seal and missing packing slip.
+167,2026-08-11,review,Ordered black version of SKU-2104 but received a completely different model and color.
+168,2026-10-15,review,My card was double billed on invoice INV-7099 for the same subscription renewal.
+169,2026-11-01,support_ticket,Is the warranty period 12 months or 24 months on SKU-8840?
+170,2026-08-20,review,Charged a foreign currency conversion fee not shown anywhere during checkout on ORD-5918.
+171,2026-10-13,support_ticket,Device SKU-1002 arrived defective out of the box and does not power on at all.
+172,2026-08-04,support_ticket,Invoice INV-7923 includes a mystery handling fee I never authorized.
+173,2026-10-12,review,Charged a foreign currency conversion fee not shown anywhere during checkout on ORD-8549.
+174,2026-09-18,review,The switch inside SKU-8840 feels loose and stopped working after 3 days of normal use.
+175,2026-08-07,review,Delivery driver left the box in the rain; the carton was soaked and the item may be damaged.
+176,2026-10-02,support_ticket,I was charged twice for order ORD-6521 and still have no refund after 17 days. Very frustrating.
+177,2026-08-15,support_ticket,"Battery drains completely in under 19 minutes on SKU-2104, definitely faulty hardware."
+178,2026-10-16,support_ticket,Item arrived 4 days late with a broken seal and missing packing slip.
+179,2026-08-16,support_ticket,Recurring monthly charge of $29 keeps appearing after I cancelled my subscription last month.
+180,2026-08-10,support_ticket,Invoice INV-2439 includes a mystery handling fee I never authorized.
+181,2026-10-13,support_ticket,Package for ORD-4573 has been stuck in 'processing' for 5 days with no tracking update.
+182,2026-08-03,support_ticket,Tracking link for ORD-6812 returned ERR-429 and never updated after leaving the warehouse.
+183,2026-08-14,support_ticket,I would like to update the shipping address on pending order ORD-7564.
+184,2026-08-29,support_ticket,Tracking link for ORD-5292 returned ERR-429 and never updated after leaving the warehouse.
+185,2026-09-14,review,"Tracking marks ORD-1625 as delivered, but I never received the package at my address."
+186,2026-10-17,review,"Tracking marks ORD-2935 as delivered, but I never received the package at my address."
+187,2026-10-27,support_ticket,My card was double billed on invoice INV-2451 for the same subscription renewal.
+188,2026-09-26,review,"Excellent value for the price, matches the technical specifications listed for ORD-8079."
+189,2026-09-27,support_ticket,Product firmware crashed repeatedly with code ERR-404 and failed within a week.
+190,2026-09-29,support_ticket,Refund for returned item SKU-3310 still has not shown up in my bank account after 5 days.
+191,2026-10-04,support_ticket,"Unit SKU-6620 overheats after about 18 minutes of continuous use, seems like a defect."
+192,2026-08-06,review,I was charged twice for order ORD-4690 and still have no refund after 5 days. Very frustrating.
+193,2026-09-06,support_ticket,Item arrived 8 days late with a broken seal and missing packing slip.
+194,2026-08-13,support_ticket,Delivery driver left the box in the rain; the carton was soaked and the item may be damaged.
+195,2026-10-14,review,"Battery drains completely in under 18 minutes on SKU-3310, definitely faulty hardware."
+196,2026-09-09,review,Ordered black version of SKU-8840 but received a completely different model and color.
+197,2026-10-05,support_ticket,"Casing on SKU-2104 arrived cracked, looks like poor packaging damaged it during shipping."
+198,2026-08-25,support_ticket,Delivery driver left the box in the rain; the carton was soaked and the item may be damaged.
+199,2026-10-24,review,Unexpected late fee on invoice INV-2269 even though payment cleared before the due date.
+200,2026-11-01,review,"Tracking marks ORD-5892 as delivered, but I never received the package at my address."

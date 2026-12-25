@@ -1,0 +1,161 @@
+[
+  {
+    "slice": "exact_code",
+    "query": "ERR-502 firmware restart",
+    "relevant_ids": [
+      1
+    ]
+  },
+  {
+    "slice": "exact_code",
+    "query": "ERR-504 ORD-9081 double billed",
+    "relevant_ids": [
+      2
+    ]
+  },
+  {
+    "slice": "exact_code",
+    "query": "ERR-408 ORD-9082 tracking",
+    "relevant_ids": [
+      3
+    ]
+  },
+  {
+    "slice": "exact_code",
+    "query": "ORD-9099 wrong item SKU-1002",
+    "relevant_ids": [
+      6
+    ]
+  },
+  {
+    "slice": "exact_code",
+    "query": "INV-7788 customs fee",
+    "relevant_ids": [
+      7
+    ]
+  },
+  {
+    "slice": "exact_code",
+    "query": "ORD-9101 wrong building",
+    "relevant_ids": [
+      9
+    ]
+  },
+  {
+    "slice": "exact_code",
+    "query": "ORD-9102 refund missing 14 days",
+    "relevant_ids": [
+      10
+    ]
+  },
+  {
+    "slice": "multi_term",
+    "query": "SKU-4410 boot error restart",
+    "relevant_ids": [
+      1
+    ]
+  },
+  {
+    "slice": "multi_term",
+    "query": "SKU-7721 overheating burnt",
+    "relevant_ids": [
+      4
+    ]
+  },
+  {
+    "slice": "multi_term",
+    "query": "ORD-9081 Visa card double billed",
+    "relevant_ids": [
+      2
+    ]
+  },
+  {
+    "slice": "multi_term",
+    "query": "ORD-9082 delivery 11 days late",
+    "relevant_ids": [
+      3
+    ]
+  },
+  {
+    "slice": "multi_term",
+    "query": "ORD-9099 SKU-4410 not as described",
+    "relevant_ids": [
+      6
+    ]
+  },
+  {
+    "slice": "multi_term",
+    "query": "INV-7788 undisclosed $45 fee",
+    "relevant_ids": [
+      7
+    ]
+  },
+  {
+    "slice": "constrained",
+    "query": "negative reviews about overheating SKU-7721",
+    "relevant_ids": [
+      4
+    ]
+  },
+  {
+    "slice": "constrained",
+    "query": "positive reviews about SKU-7721 replacement",
+    "relevant_ids": [
+      5
+    ]
+  },
+  {
+    "slice": "constrained",
+    "query": "support tickets about wrong item after 2026-10-25",
+    "relevant_ids": [
+      6
+    ]
+  },
+  {
+    "slice": "constrained",
+    "query": "positive reviews about shipping ORD-9100",
+    "relevant_ids": [
+      8
+    ]
+  },
+  {
+    "slice": "constrained",
+    "query": "negative support tickets about invoice fee after 2026-10-31",
+    "relevant_ids": [
+      7
+    ]
+  },
+  {
+    "slice": "constrained",
+    "query": "negative reviews about refund after 2026-11-04",
+    "relevant_ids": [
+      10
+    ]
+  },
+  {
+    "slice": "category_multi",
+    "query": "negative support tickets about billing after 2026-10-15",
+    "relevant_ids": [
+      2,
+      7,
+      15,
+      17,
+      52,
+      150,
+      187
+    ]
+  },
+  {
+    "slice": "category_multi",
+    "query": "negative reviews about delivery after 2026-10-15",
+    "relevant_ids": [
+      3,
+      96,
+      113,
+      121,
+      155,
+      186,
+      200
+    ]
+  }
+]
