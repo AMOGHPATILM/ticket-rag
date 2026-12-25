@@ -41,7 +41,7 @@ THEMES: dict[str, list[str]] = {
 }
 
 POSITIVE_KEYWORDS: list[str] = [
-    "great", "excellent", "happy", "responsive", "resolved",
+    "great", "excellent", "happy", "responsive", "resolved", "promptly",
     "solid build", "fast shipping", "no issues", "no hassle",
     "works exactly as described", "arrived a day early",
 ]
@@ -49,12 +49,13 @@ POSITIVE_KEYWORDS: list[str] = [
 NEGATIVE_KEYWORDS: list[str] = [
     "frustrating", "disappointed", "stopped working", "broken", "cracked",
     "loose", "overheats", "overheating", "faulty", "damaged", "failed",
-    "missing a pin", "missing pin", "doesn't fit", "doesn't click",
-    "doesn't power on", "doesn't match", "different model", "never received",
-    "wrong building", "stuck in 'processing'", "delayed", "late fee",
-    "unexpected", "extra charge", "extra bank fees", "double billed",
+    "thermal shutdown", "missing a pin", "missing pin", "doesn't fit",
+    "doesn't click", "doesn't power on", "doesn't match", "different model",
+    "instead of", "never received", "wrong building", "stuck in 'processing'",
+    "delayed", "held in customs", "late fee", "overdraft", "unexpected",
+    "extra charge", "extra bank fees", "double billed", "billed twice",
     "charged twice", "cancelled", "hasn't shown up", "never signed up",
-    "never updated", "soaked", "defective", "refund", "refunded",
+    "never updated", "zero reply", "soaked", "defective", "refund", "refunded",
     "no clear update", "no tracking update", "not as described",
 ]
 
