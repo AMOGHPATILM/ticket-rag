@@ -216,16 +216,24 @@ class TestProjectImprovements(unittest.TestCase):
         self.assertEqual(report["validator"]["hard_failures"]["f1"], 1.0)
         self.assertEqual(report["validator"]["any_issue_flags"]["f1"], 1.0)
 
-    def test_200_ticket_benchmark_auto_filter_beats_raw(self):
+    def test_scaled_benchmark_auto_filter_and_code_exactness(self):
         from src.benchmark import run_benchmark
+        from src.retriever import _to_or_query
 
-        report = run_benchmark()
-        self.assertEqual(report["total_tickets"], 200)
+        self.assertEqual(_to_or_query("ERR-99999 failure"), '"ERR-99999" OR "failure"')
+        report = run_benchmark(verbose=False)
+        self.assertEqual(report["total_tickets"], 5000)
+        self.assertEqual(report["total_queries"], 80)
         raw = report["configs"]["bm25_or"]["overall"]
         filtered = report["configs"]["bm25_auto_filter"]["overall"]
         self.assertGreater(filtered["hit1"], raw["hit1"])
+        self.assertGreater(filtered["recall5"], raw["recall5"])
+        self.assertGreater(filtered["precision5"], raw["precision5"])
         self.assertGreater(filtered["ndcg5"], raw["ndcg5"])
         self.assertLess(filtered["off_target_rate"], raw["off_target_rate"])
+        self.assertGreaterEqual(
+            report["configs"]["bm25_auto_filter"]["unanswerable"]["abstention_rate"], 0.5
+        )
 
 
 if __name__ == "__main__":

@@ -7,6 +7,8 @@ embedding model + vector index. This trades some recall on paraphrased
 queries for: zero embedding cost, full interpretability (you can see
 exactly which keywords matched), and no external vector DB dependency.
 """
+import re
+
 from .db import DEFAULT_DB_PATH, get_connection
 from .text_utils import STOPWORDS, extract_alnum_terms
 from .theme_grouper import classify_sentiment
@@ -14,16 +16,28 @@ from .theme_grouper import classify_sentiment
 DB_PATH = DEFAULT_DB_PATH
 VALID_SENTIMENTS = frozenset({"positive", "negative", "neutral"})
 VALID_QUERY_MODES = frozenset({"or", "and_fallback"})
+_CODE_OR_TERM_RE = re.compile(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)+|[A-Za-z0-9]+")
 
 
 def _extract_query_terms(query: str) -> list[str]:
     if not query or not query.strip():
         return []
-    raw_terms = extract_alnum_terms(query)
+    raw_terms = _CODE_OR_TERM_RE.findall(query)
     if not raw_terms:
         return []
-    meaningful = [t for t in raw_terms if t.lower() not in STOPWORDS]
-    return meaningful if meaningful else raw_terms
+    # Only keep hyphenated tokens that look like identifiers (contain at least one digit);
+    # split plain hyphenated prose (e.g. "well-built") via extract_alnum_terms.
+    tokens: list[str] = []
+    for term in raw_terms:
+        if "-" in term:
+            if any(ch.isdigit() for ch in term):
+                tokens.append(term)
+            else:
+                tokens.extend(extract_alnum_terms(term))
+        else:
+            tokens.append(term)
+    meaningful = [t for t in tokens if t.lower() not in STOPWORDS]
+    return meaningful if meaningful else tokens
 
 
 def _to_or_query(query: str) -> str:
@@ -141,7 +155,8 @@ def search(
                 return and_rows[:top_k]
 
             seen_ids = {r["ticket_id"] for r in and_rows}
-            or_rows = _run_fts_query(conn, or_query, None, channel, since, until)
+            or_limit = None if norm_sentiment is not None else (top_k + len(seen_ids))
+            or_rows = _run_fts_query(conn, or_query, or_limit, channel, since, until)
             for row in or_rows:
                 if row["ticket_id"] in seen_ids:
                     continue

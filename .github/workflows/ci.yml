@@ -33,5 +33,5 @@ jobs:
       - name: Run strict evaluation gate
         run: python -m src.evaluate --mode all --strict
 
-      - name: Run 200-ticket benchmark
+      - name: Run 5,000-ticket benchmark
         run: python -m src.benchmark

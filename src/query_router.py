@@ -111,3 +111,55 @@ def parse_constraints(query: str) -> dict[str, Any]:
         "until": until,
         "extracted": extracted,
     }
+
+
+# Map broad single-topic query phrases to their canonical theme bucket.
+_TOPIC_ALIASES: dict[str, str] = {
+    "billing": "billing",
+    "bill": "billing",
+    "refund": "billing",
+    "refunds": "billing",
+    "delivery": "delivery",
+    "shipping": "delivery",
+    "defect": "product_defect",
+    "defects": "product_defect",
+    "defective": "product_defect",
+    "product defect": "product_defect",
+    "wrong item": "wrong_item",
+    "wrong product": "wrong_item",
+    "support": "support",
+}
+
+
+_EXPAND_STOPWORDS = frozenset({
+    "not", "the", "and", "for", "does", "customer", "team", "item",
+    "product", "label", "match", "description", "double", "missing",
+})
+
+
+def expand_topic_query(query: str) -> tuple[str, str | None]:
+    """Expand a broad single-topic query using theme_grouper.THEMES synonyms.
+
+    Only triggers when the normalized query matches a known topic alias (so
+    exact SKU/ERR/ORD/INV needles and multi-detail queries are never diluted).
+    Returns ``(expanded_query, matched_theme_or_None)``.
+    """
+    from .theme_grouper import THEMES
+
+    norm = re.sub(r"\s+", " ", (query or "").strip().lower())
+    theme = _TOPIC_ALIASES.get(norm)
+    if theme is None:
+        return query, None
+    keywords = THEMES.get(theme, [])
+    if not keywords:
+        return query, None
+    # Keep distinctive single-word alphanumeric terms so FTS5 OR matching stays focused.
+    terms: list[str] = []
+    seen: set[str] = set()
+    for kw in keywords:
+        for tok in re.findall(r"[A-Za-z0-9]+", kw.lower()):
+            if len(tok) >= 3 and tok not in seen and tok not in _EXPAND_STOPWORDS:
+                seen.add(tok)
+                terms.append(tok)
+    return (" ".join(terms), theme) if terms else (query, None)
+
